@@ -1,3 +1,6 @@
+
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/e9e25a00-b123-4e7b-8ffe-a7f985234a4d" />
+
 🛰️ QUENNE Tri-Function Satellite Platform (QTSP)
 
 https://img.shields.io/badge/License-Apache%202.0-blue.svg
